@@ -1,0 +1,29 @@
+.primeiro {
+    color: white;
+    background-color: black;
+    text-align: center;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.segundo {
+    color: rgb(0, 0, 0);
+    background:  rgb(0, 94, 129);
+}
+
+.Foto {
+    width: 200px;
+    height: 200px;
+    display: flex;
+}
+
+.fundo{
+    background-color: rgb(0, 94, 129);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 200px;
+}
+.terceiro{
+    text-align: center;
+}
